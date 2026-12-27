@@ -1,0 +1,13 @@
+راهنمای تولید APK در Android Studio
+
+۱) پوشه android را از این بسته در Android Studio باز کنید.
+۲) در SDK Manager، Android SDK Platform 35 و Android SDK Build-Tools را نصب کنید.
+۳) از بخش Gradle JDK، JDK 17 یا Embedded JDK نسخه 17 را انتخاب کنید.
+۴) پروژه از Android Gradle Plugin 8.6.1 استفاده می‌کند؛ Gradle 8.7 لازم است. در صورت نبود Gradle Wrapper، از تنظیم Gradle Local Installation نسخه 8.7 استفاده کنید.
+۵) Gradle Sync را انجام دهید و اجازه دهید وابستگی‌های AndroidX دریافت شوند.
+۶) از منوی Build > Build Bundle(s) / APK(s) > Build APK(s) خروجی بگیرید.
+۷) فایل Debug در مسیر app/build/outputs/apk/debug/app-debug.apk قرار می‌گیرد. برای انتشار عمومی، از Build > Generate Signed Bundle / APK نسخه Release امضاشده بسازید و فایل کلید JKS و رمز آن را نگه دارید.
+
+این پروژه یک WebView بومی اندروید است؛ فایل‌های وب و لوگو داخل assets برنامه بسته‌بندی شده‌اند و صفحه با WebViewAssetLoader از مبدأ امن داخلی بارگذاری می‌شود. اشتراک‌گذاری PDF از منوی بومی اندروید انجام می‌شود.
+
+توجه: در محیط آماده‌سازی این بسته، Android SDK و ابزارهای کامپایل نصب نیست؛ فایل APK نهایی در این بسته ساخته نشده است.
